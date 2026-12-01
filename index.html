@@ -1,65 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Accounting Study Tool</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f7fb;
-            color: #23354d;
-            margin: 0;
-        }
-
-        header {
-            background-color: #23354d;
-            color: white;
-            text-align: center;
-            padding: 35px;
-        }
-
-        main {
-            max-width: 900px;
-            margin: auto;
-            padding: 25px;
-        }
-
-        section {
-            background-color: white;
-            padding: 25px;
-            margin-bottom: 25px;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px #dddddd;
-        }
-
-        button {
-            background-color: #345d8c;
-            color: white;
-            padding: 12px 20px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Practice ACCT 261 with formula flashcards, business cases and paired assessments.">
+    <title>ACCT 261 Accounting Study Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="content.js" defer></script>
+    <script src="app.js" defer></script>
 </head>
-
 <body>
-
-<header>
-    <h1>Accounting Study Hub</h1>
-    <p>Learn, memorize, and apply accounting concepts.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+    <div class="shell bar">
+        <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">▥</span> ACCT 261 <span class="brand-detail">Study Hub</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#trainer">Formula Trainer</a>
+            <a href="#cases">Case Simulator</a>
+            <a href="#progress">My Progress</a>
+        </nav>
+    </div>
 </header>
-
-<main>
-
+<main id="main" class="shell" tabindex="-1">
+    <div id="home" class="view">
+        <header class="hero">
+            <span class="eyebrow">ACCT 261 / STUDY WORKSPACE</span>
+            <h1>Accounting Study Hub</h1>
+            <p>Build formula fluency and practice making decisions with real-world accounting scenarios.</p>
+        </header>
+        <div class="statement panel">
     <section>
         <h2>My Learning Problem</h2>
 
@@ -73,24 +43,23 @@
         <p><strong>What Fixed Looks Like:</strong>
         Rather than relying soley on memorization, it is important to approach problem-solving in accounting through real world application.</p>
     </section>
-
-    <section>
-        <h2>Formula Flashcards</h2>
-        <p>Practice remembering accounting formulas and understanding when to use them.</p>
-        <button disabled>Coming Soon</button>
-    </section>
-
-    <section>
-        <h2>Interactive Practice Problems</h2>
-        <p>Practice selecting the correct formula and applying accounting concepts to realistic problems.</p>
-        <button disabled>Coming Soon</button>
-    </section>
-
+        </div>
+        <section aria-labelledby="study-title">
+            <div class="section-heading"><h2 id="study-title">Study tools</h2><span>Chapter 7 / Chapter 11 / ESG</span></div>
+            <div class="tool-grid">
+                <article class="panel tool"><span class="tile-icon" aria-hidden="true">∑</span><h3>Formula Trainer</h3><p>Flip flashcards, choose formulas, and practice with 24 questions that build in difficulty.</p><a class="button" href="#trainer">Open trainer</a></article>
+                <article class="panel tool"><span class="tile-icon" aria-hidden="true">▤</span><h3>Case Simulator</h3><p>Advise 10 fictional businesses and check your recommendations against worked solutions.</p><a class="button" href="#cases">Explore cases</a></article>
+                <article class="panel tool"><span class="tile-icon" aria-hidden="true">▥</span><h3>My Progress</h3><p>Take the baseline before studying, then compare it with a matched final assessment.</p><a class="button" href="#progress">View progress</a></article>
+            </div>
+        </section>
+    </div>
+    <div id="trainer" class="view" hidden></div>
+    <div id="cases" class="view" hidden></div>
+    <div id="progress" class="view" hidden></div>
+    <div id="assessment" class="view" hidden></div>
+    <p id="storage-notice" role="status" hidden>Browser storage is unavailable. Progress will last only until you close or reload this page.</p>
+    <noscript><p>Enable JavaScript to use the interactive tools.</p></noscript>
 </main>
-
-<footer>
-    <p>BMIS 235 | HTML 4 Project</p>
-</footer>
-
+<footer class="shell footer"><span>ACCT 261 Accounting Study Hub</span><span>BMIS 235 | HTML 4 Project</span></footer>
 </body>
 </html>
